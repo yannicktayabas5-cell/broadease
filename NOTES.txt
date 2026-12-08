@@ -3,3 +3,11 @@ The four BoardEase frames use three font families, with Inter doing most of the 
 Inter (body, labels, prices, buttons): about 240 text layers across all four frames. It appears in Regular, Light, Medium, Semi Bold, and Bold.
 Playfair Display (headings on the Main Page frames): about 28 text layers, in Regular, Bold, Bold Italic, and Black Italic. It's used for the "Welcome to BoardEase" hero, section titles like "Featured boarding houses," and the large numbers ("12+", "1").
 Crimson Pro (headings on the Dormitory Profile frames): about 10 text layers, in Bold only. It's used for "Sunrise Dormitory" and "House rules."
+
+git init
+git add .
+git status
+git commit -m "feat: initial BoardEase project"
+git branch -M main
+git remote add origin https://github.com/yannicktayabas5-cell/broadease.git
+git push -u origin main
