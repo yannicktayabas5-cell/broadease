@@ -1,0 +1,1377 @@
+.property-profile-page {
+    position: relative;
+    isolation: isolate;
+    overflow-anchor: none;
+    padding-block: clamp(0.75rem, 2vw, 1.5rem) 4rem;
+}
+
+.property-profile-page::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 8% 12%, rgba(191, 157, 105, 0.13), transparent 34rem),
+        radial-gradient(ellipse at 88% 48%, rgba(65, 105, 77, 0.1), transparent 38rem);
+    content: "";
+    pointer-events: none;
+}
+
+.property-profile-page .property-breadcrumb {
+    margin-bottom: 0.75rem;
+}
+
+.property-profile-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(17rem, 0.9fr);
+    align-items: stretch;
+    gap: clamp(0.85rem, 1.7vw, 1.35rem);
+}
+
+.house-profile-gallery {
+    display: grid;
+    min-width: 0;
+    min-height: 17rem;
+    height: clamp(18rem, 25.2vw, 21.5rem);
+    overflow: hidden;
+    background: #e8e8df;
+    border: 1px solid rgba(37, 75, 58, 0.1);
+    border-radius: 1.1rem;
+    box-shadow: var(--shadow);
+}
+
+.house-profile-gallery.has-side-photos {
+    grid-template-columns: minmax(0, 2fr) minmax(7rem, 0.85fr);
+    gap: 0.3rem;
+}
+
+.house-profile-gallery-main,
+.house-profile-gallery-side {
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+}
+
+.house-profile-gallery-main {
+    overflow: hidden;
+    background: #e8e8df;
+}
+
+.house-profile-gallery-main > img,
+.house-profile-gallery-tile img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.house-profile-gallery-tile img {
+    object-fit: cover;
+}
+
+.house-profile-gallery-side {
+    display: grid;
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+    gap: 0.3rem;
+}
+
+.house-profile-gallery-side > :only-child {
+    grid-row: 1 / -1;
+}
+
+.house-profile-gallery-tile {
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    padding: 0;
+    background: #e8e8df;
+    border: 0;
+    cursor: pointer;
+}
+
+.house-profile-gallery-tile:focus-visible,
+.house-profile-gallery-main .property-gallery-button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: -3px;
+}
+
+.house-profile-status,
+.house-profile-photo-count,
+.house-profile-gallery-main .property-gallery-button {
+    position: absolute;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 2.45rem;
+    padding: 0.45rem 0.75rem;
+    color: var(--primary-dark);
+    background: rgba(255, 253, 248, 0.95);
+    border: 1px solid rgba(37, 75, 58, 0.1);
+    border-radius: 999px;
+    box-shadow: 0 3px 14px rgba(20, 40, 30, 0.12);
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.house-profile-status {
+    top: 0.8rem;
+    left: 0.8rem;
+}
+
+.house-profile-status > span {
+    width: 0.6rem;
+    height: 0.6rem;
+    background: #18a45a;
+    border-radius: 50%;
+}
+
+.house-profile-status.is-unavailable > span {
+    background: #838b84;
+}
+
+.house-profile-photo-count {
+    bottom: 0.8rem;
+    left: 0.8rem;
+}
+
+.house-profile-gallery-main .property-gallery-button {
+    right: 0.8rem;
+    bottom: 0.8rem;
+    min-height: 2.75rem;
+    cursor: pointer;
+}
+
+.property-profile-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0.35rem;
+    min-width: 0;
+    margin: 0;
+    padding: clamp(0.25rem, 1vw, 0.8rem);
+}
+
+.house-profile-distance {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0.4rem 0.65rem;
+    color: #15583b;
+    background: #e0f2df;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 650;
+}
+
+.house-profile-distance i,
+.house-profile-availability i {
+    color: var(--primary);
+}
+
+.property-profile-heading .property-title-line {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+}
+
+.property-profile-heading .property-title-line h1 {
+    font-family: 'Crimson Pro', Georgia, 'Times New Roman', serif;
+    font-size: clamp(2rem, 3vw, 2.4rem);
+    line-height: 1;
+}
+
+.property-profile-heading .house-policy-label {
+    margin-top: 0.35rem;
+}
+
+.property-profile-heading .house-directory-location {
+    margin: 0;
+    font-size: 0.88rem;
+}
+
+.house-profile-availability {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-top: 0.1rem;
+    color: var(--text);
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+.house-profile-price {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.45rem;
+    width: 100%;
+    margin-top: 0;
+    padding-block: 0.4rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.house-profile-price strong {
+    color: var(--primary);
+    font-size: clamp(1.55rem, 2.5vw, 1.9rem);
+    font-weight: 750;
+    line-height: 1.1;
+}
+
+.house-profile-price > span {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.house-profile-price small {
+    flex-basis: 100%;
+    color: var(--success);
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.house-profile-highlight-amenities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    width: 100%;
+    margin-top: 0.15rem;
+}
+
+.house-profile-highlight-amenities span {
+    display: flex;
+    min-width: 4.25rem;
+    min-height: 3.2rem;
+    flex: 1 1 4.25rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    padding: 0.35rem;
+    color: var(--text);
+    background: #edf2e9;
+    border-radius: 0.7rem;
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.house-profile-highlight-amenities i {
+    color: var(--primary);
+    font-size: 1rem;
+}
+
+.house-profile-amenity-note {
+    margin-top: -0.3rem;
+    color: var(--muted);
+    font-size: 0.65rem;
+}
+
+.property-section-nav {
+    position: static;
+    top: auto;
+    z-index: auto;
+    display: flex;
+    flex-wrap: wrap;
+    overflow: visible;
+    gap: 0.4rem;
+    margin-top: 1rem;
+    padding: 0.45rem;
+    background: rgba(255, 253, 248, 0.96);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    box-shadow: 0 5px 18px rgba(28, 54, 40, 0.08);
+}
+
+.property-section-nav [role="tab"] {
+    display: inline-flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 2.6rem;
+    padding: 0.5rem 0.9rem;
+    color: var(--text);
+    border: 0;
+    background: transparent;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.property-section-nav [role="tab"]:hover,
+.property-section-nav [role="tab"]:focus-visible {
+    color: #fff;
+    background: var(--primary);
+}
+
+.property-section-nav [role="tab"][aria-selected="true"] {
+    color: #fff;
+    background: var(--primary);
+}
+
+.property-profile-main {
+    min-width: 0;
+}
+
+.property-profile-content {
+    min-width: 0;
+    margin-top: 1rem;
+}
+
+.property-profile-sidebar {
+    min-width: 0;
+}
+
+.property-profile-section,
+.property-overview-section {
+    margin: 0;
+    scroll-margin-top: 6rem;
+}
+
+.property-tab-panel[hidden] {
+    display: none !important;
+}
+
+.property-profile-section.property-tab-panel {
+    padding: clamp(1rem, 2vw, 1.5rem);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.property-overview-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1.8fr) minmax(0, 0.9fr);
+    align-items: stretch;
+    gap: 1rem;
+    padding: clamp(1rem, 2vw, 1.5rem);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.property-overview-copy {
+    grid-column: 1;
+}
+
+.property-overview-quickfacts {
+    display: flex;
+    grid-column: 2;
+    flex-direction: column;
+    gap: 0.7rem;
+    min-width: 0;
+    padding: 0.85rem;
+    background: #edf3e6;
+    border-radius: 0.85rem;
+}
+
+.property-overview-quickfacts h3 {
+    margin: 0;
+    color: var(--primary-dark);
+    font-size: 0.95rem;
+    font-weight: 750;
+}
+
+.property-overview-quickfacts > div {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.55rem;
+    min-width: 0;
+    color: var(--primary);
+}
+
+.property-overview-quickfacts > div > i {
+    flex: 0 0 auto;
+    margin-top: 0.1rem;
+}
+
+.property-overview-quickfacts > div > span {
+    display: grid;
+    gap: 0.1rem;
+    min-width: 0;
+}
+
+.property-overview-quickfacts small {
+    color: var(--muted);
+    font-size: 0.67rem;
+}
+
+.property-overview-quickfacts strong {
+    overflow-wrap: anywhere;
+    color: var(--text);
+    font-size: 0.75rem;
+}
+
+.property-overview-copy {
+    max-width: none;
+}
+
+.property-overview-copy .section-kicker {
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.property-overview-copy h2,
+.property-section-heading h2 {
+    margin: 0.15rem 0 0;
+    color: var(--primary-dark);
+    font-family: 'Crimson Pro', Georgia, 'Times New Roman', serif;
+    font-size: clamp(1.55rem, 2.5vw, 2rem);
+    font-weight: 700;
+}
+
+.property-overview-copy p {
+    margin: 0.45rem 0 0;
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.property-facts {
+    gap: 0.75rem;
+    padding: 0;
+    background: transparent;
+    border: 0;
+}
+
+.property-fact {
+    align-items: flex-start;
+    padding: 0.75rem;
+    background: #f2f4ed;
+    border-radius: 0.75rem;
+}
+
+.property-fact-icon {
+    color: var(--primary);
+    background: #e3ebdf;
+}
+
+.property-fact strong {
+    font-size: 0.82rem;
+}
+
+.property-section-heading {
+    margin-bottom: 0.75rem;
+}
+
+.property-section-heading .section-kicker {
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.house-profile-location-address {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+    margin: 0 0 0.85rem;
+    color: var(--muted);
+}
+
+.house-profile-location-address i {
+    flex: 0 0 auto;
+    margin-top: 0.2rem;
+    color: var(--accent);
+}
+
+.property-profile-section .property-map {
+    height: clamp(18rem, 38vw, 30rem);
+}
+
+.house-profile-section-note {
+    margin: 0 0 0.7rem;
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+
+.property-amenities-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.property-amenities-list span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.7rem;
+    padding: 0.55rem 0.8rem;
+    color: var(--primary-dark);
+    background: #edf2e9;
+    border-radius: 0.75rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.property-amenities-list i {
+    color: var(--success);
+}
+
+.property-room-actions,
+.property-room-carousel-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.property-room-carousel-controls {
+    flex: 0 0 auto;
+}
+
+.property-room-carousel-control {
+    display: inline-grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    color: var(--primary-dark);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+}
+
+.property-room-carousel-control:hover:not(:disabled) {
+    color: #fff;
+    background: var(--primary);
+}
+
+.property-room-carousel-control:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.property-room-carousel-control:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.property-room-carousel {
+    min-width: 0;
+}
+
+.property-room-grid {
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    padding: 0 0 0.4rem;
+    overscroll-behavior-inline: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+}
+
+.property-room-grid:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.property-room-card {
+    flex: 0 0 min(100%, 19rem);
+    scroll-snap-align: start;
+}
+
+.property-room-photo {
+    aspect-ratio: 1.9;
+}
+
+.property-room-copy {
+    gap: 0.5rem;
+    padding: 0.75rem;
+}
+
+.property-profile-sidebar {
+    display: grid;
+    gap: 0.85rem;
+}
+
+.property-contact-card,
+.property-inquiry-card {
+    display: grid;
+    gap: 0.75rem;
+    padding: 1rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.property-contact-card h2,
+.property-inquiry-intro h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin: 0;
+    color: var(--primary-dark);
+    font-family: Inter, Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 750;
+}
+
+.property-contact-card h2 i,
+.property-inquiry-intro h2 i {
+    color: var(--primary);
+    font-size: 1.2rem;
+}
+
+.property-contact-number {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 650;
+}
+
+.property-contact-copy {
+    display: inline-flex;
+    min-width: 4.25rem;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    margin-left: auto;
+    padding: 0.45rem 0.7rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--primary-dark);
+    background: transparent;
+    font: inherit;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.property-contact-copy:hover,
+.property-contact-copy:focus-visible {
+    border-color: var(--primary);
+    background: color-mix(in srgb, var(--primary) 8%, white);
+}
+
+.property-contact-copy:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.property-contact-copy-status {
+    color: var(--muted);
+    font-size: 0.75rem;
+}
+
+.property-contact-copy-status:empty {
+    display: none;
+}
+
+.property-contact-help,
+.property-inquiry-intro p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.property-contact-card .btn {
+    min-height: 2.75rem;
+    border-radius: 999px;
+}
+
+.property-inquiry-card {
+    gap: 0.85rem;
+    scroll-margin-top: 6rem;
+}
+
+.property-inquiry-intro {
+    display: grid;
+    gap: 0.45rem;
+}
+
+.property-inquiry-form {
+    gap: 0.7rem;
+}
+
+.property-inquiry-form .form-label {
+    text-transform: none;
+    letter-spacing: normal;
+    font-size: 0.78rem;
+}
+
+.property-inquiry-fields {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.property-inquiry-form .form-control,
+.property-inquiry-form .form-select {
+    min-height: 2.8rem;
+    border-radius: 0.7rem;
+}
+
+.property-inquiry-form textarea.form-control {
+    min-height: 6.5rem;
+}
+
+.property-inquiry-form .btn {
+    min-height: 2.9rem;
+    border-radius: 999px;
+}
+
+.property-photo-grid img {
+    object-fit: contain;
+    background: #e8e8df;
+}
+
+.property-photo-open {
+    display: block;
+    width: 100%;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    border-radius: 0.75rem;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+.property-photo-open:focus-visible,
+.property-photo-lightbox button:focus-visible {
+    outline: 3px solid #d5ef91;
+    outline-offset: 3px;
+}
+
+.property-photo-lightbox[hidden] {
+    display: none !important;
+}
+
+.property-photo-lightbox {
+    position: fixed;
+    z-index: 1060;
+    inset: 0;
+    display: grid;
+    grid-template-columns: minmax(3.5rem, 1fr) minmax(0, 5fr) minmax(3.5rem, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    align-items: center;
+    justify-items: center;
+    padding: 3.5rem 1rem 2rem;
+    color: #fff;
+    background: rgb(10 16 15 / 96%);
+}
+
+.property-photo-lightbox-figure {
+    grid-column: 2;
+    grid-row: 1;
+    display: grid;
+    justify-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    margin: 0;
+}
+
+.property-photo-lightbox-figure img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: contain;
+}
+
+.property-photo-lightbox-figure figcaption {
+    color: #fff;
+    text-align: center;
+}
+
+.property-photo-lightbox button {
+    display: grid;
+    width: 2.8rem;
+    height: 2.8rem;
+    place-items: center;
+    border: 1px solid rgb(255 255 255 / 35%);
+    border-radius: 50%;
+    color: #fff;
+    background: rgb(255 255 255 / 12%);
+}
+
+.property-photo-lightbox-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+}
+
+.property-photo-lightbox-control {
+    grid-row: 1;
+}
+
+.property-photo-lightbox-previous {
+    grid-column: 1;
+}
+
+.property-photo-lightbox-next {
+    grid-column: 3;
+}
+
+.property-photo-lightbox-count {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    padding-top: 0.5rem;
+    color: rgb(255 255 255 / 75%);
+    font-size: 0.85rem;
+}
+
+.property-mobile-cta {
+    display: none;
+}
+
+body.modal-open .property-mobile-cta {
+    display: none;
+}
+
+@media (min-width: 992px) {
+    .property-profile-page > .container {
+        display: grid;
+        grid-template-columns: minmax(0, 1.8fr) minmax(17rem, 0.75fr);
+        align-items: start;
+        gap: 0 1rem;
+    }
+
+    .property-profile-page .property-breadcrumb {
+        grid-column: 1 / -1;
+        margin-bottom: 0;
+    }
+
+    .property-profile-page .property-profile-main {
+        grid-column: 1;
+        min-width: 0;
+    }
+
+    .property-profile-page .property-profile-sidebar {
+        grid-column: 2;
+        grid-row: 2;
+        position: static;
+    }
+
+    .property-profile-sidebar {
+        margin-top: 0;
+    }
+}
+
+@media (min-width: 1200px) {
+    .property-profile-page {
+        padding-top: 0;
+    }
+
+    .property-profile-page > .container {
+        grid-template-columns: minmax(0, 1.8fr) minmax(15rem, 0.75fr);
+    }
+
+    .property-profile-page .property-section-nav {
+        margin-top: 1.4rem;
+        padding-block: 0.3rem;
+    }
+
+    .property-profile-page .property-section-nav [role="tab"] {
+        min-height: 2.4rem;
+    }
+
+    .property-profile-page .property-overview-section {
+        gap: 0.7rem;
+        padding: 0.8rem;
+    }
+
+}
+
+@media (max-width: 991.98px) {
+    .property-profile-page > .container {
+        display: block;
+    }
+
+    .property-profile-hero-grid {
+        grid-template-columns: minmax(0, 1.2fr) minmax(15rem, 0.9fr);
+    }
+
+    .property-profile-heading {
+        padding: 0.15rem;
+    }
+
+    .property-profile-content {
+        width: 100%;
+    }
+
+    .property-profile-sidebar {
+        position: static;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    .property-facts {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .property-overview-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .property-overview-copy {
+        grid-column: 1 / -1;
+    }
+
+    .property-overview-quickfacts {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .property-profile-hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .house-profile-gallery {
+        height: clamp(19rem, 68vw, 24rem);
+    }
+
+    .house-profile-gallery.has-side-photos {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 1fr) clamp(4.5rem, 13vw, 5.5rem);
+    }
+
+    .house-profile-gallery-side {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: minmax(0, 1fr);
+    }
+
+    .house-profile-gallery-side > :only-child {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    .house-profile-gallery-tile img {
+        object-fit: cover;
+    }
+
+    .property-profile-heading {
+        gap: 0.45rem;
+        padding: 0.25rem 0;
+    }
+
+    .property-profile-heading .property-title-line h1 {
+        font-size: clamp(2rem, 8vw, 2.5rem);
+    }
+
+    .property-profile-content {
+        margin-top: 0.8rem;
+    }
+
+    .property-profile-sidebar {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .property-facts {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .property-overview-section {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .property-overview-copy,
+    .property-overview-quickfacts {
+        grid-column: 1;
+    }
+
+    .property-profile-section .property-map {
+        height: clamp(16rem, 58vh, 23rem);
+    }
+
+    .property-fact {
+        padding: 0.65rem;
+    }
+
+    .property-mobile-cta {
+        position: fixed;
+        right: 1rem;
+        bottom: max(0.75rem, env(safe-area-inset-bottom));
+        left: 1rem;
+        z-index: 1035;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.55rem;
+        min-height: 3.2rem;
+        color: #fff;
+        background: var(--primary);
+        border: 1px solid var(--primary-dark);
+        border-radius: 999px;
+        box-shadow: 0 6px 20px rgba(20, 40, 30, 0.24);
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+    .property-mobile-cta.is-hidden {
+        display: none;
+    }
+
+    body:has(.property-mobile-cta) .back-to-top {
+        bottom: max(5rem, calc(env(safe-area-inset-bottom) + 4.25rem));
+    }
+}
+
+@media (max-width: 575.98px) {
+    .property-profile-page {
+        padding-top: 0.55rem;
+        padding-bottom: 5rem;
+    }
+
+    .property-breadcrumb {
+        align-items: flex-start;
+        flex-direction: row;
+    }
+
+    .property-breadcrumb-trail > span:last-child {
+        max-width: 45vw;
+    }
+
+    .property-breadcrumb > .room-back-link {
+        font-size: 0;
+        white-space: nowrap;
+    }
+
+    .property-breadcrumb > .room-back-link i {
+        font-size: 1rem;
+    }
+
+    .house-profile-gallery {
+        min-height: 18rem;
+        height: 72vw;
+        max-height: 23rem;
+        border-radius: 0.85rem;
+    }
+
+    .house-profile-gallery.has-side-photos {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .house-profile-status,
+    .house-profile-photo-count,
+    .house-profile-gallery-main .property-gallery-button {
+        min-height: 2.2rem;
+        padding: 0.35rem 0.55rem;
+        font-size: 0.7rem;
+    }
+
+    .property-section-nav {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        margin-top: 0.65rem;
+        overflow-x: auto;
+        overflow-y: hidden;
+        overscroll-behavior-inline: contain;
+        padding: 0.35rem;
+        scroll-snap-type: x proximity;
+        scrollbar-width: thin;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .property-section-nav [role="tab"] {
+        flex: 0 0 auto;
+        min-height: 2.5rem;
+        padding-inline: 0.7rem;
+        font-size: 0.75rem;
+    }
+
+    .property-section-nav [role="tab"] {
+        white-space: nowrap;
+        scroll-snap-align: start;
+    }
+
+    .property-photo-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .property-map-caption {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.6rem;
+    }
+
+    .property-map-caption .btn {
+        width: 100%;
+    }
+
+    .property-inquiry-fields {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.room-profile-page > .container {
+    display: block;
+}
+
+.room-profile-main {
+    min-width: 0;
+}
+
+.room-profile-hero-grid {
+    grid-template-columns: minmax(0, 1.45fr) minmax(17rem, 0.9fr);
+}
+
+.room-profile-gallery .house-profile-gallery-main > img {
+    object-fit: cover;
+}
+
+.room-profile-heading {
+    justify-content: center;
+    gap: 0.35rem;
+    padding: 0.15rem;
+}
+
+.room-profile-house-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    max-width: 100%;
+    padding: 0.5rem 0.75rem;
+    color: var(--primary-dark);
+    background: #edf2e9;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.room-profile-heading .property-title-line h1 {
+    margin: 0;
+    font-size: clamp(1.8rem, 2.8vw, 2.35rem);
+}
+
+.room-profile-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem 1rem;
+    color: var(--text);
+    font-size: 0.82rem;
+}
+
+.room-profile-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.room-profile-meta i {
+    color: var(--primary);
+}
+
+.room-profile-price {
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+}
+
+.room-profile-price strong {
+    font-size: clamp(1.55rem, 2.5vw, 2rem);
+}
+
+.room-profile-availability {
+    margin-left: auto;
+    padding: 0.35rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.room-profile-availability.is-available {
+    color: #15583b;
+    background: #dff3df;
+}
+
+.room-profile-availability.is-unavailable {
+    color: #4f5952;
+    background: #e8ebe7;
+}
+
+.room-profile-highlights {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: 0.2rem;
+}
+
+.room-profile-highlights span {
+    min-width: 0;
+    flex: initial;
+    padding-inline: 0.15rem;
+    font-size: 0.62rem;
+    overflow-wrap: anywhere;
+}
+
+.room-profile-address {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.4rem;
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.room-profile-address i {
+    flex: 0 0 auto;
+    margin-top: 0.1rem;
+    color: var(--primary);
+}
+
+.room-profile-page .room-profile-sidebar {
+    display: block;
+}
+
+.room-profile-sidebar .property-contact-card {
+    padding: 1.25rem;
+}
+
+.room-profile-owner-name {
+    margin: 1rem 0 0.5rem;
+    color: var(--text);
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.room-profile-contact-links {
+    display: grid;
+    gap: 0.55rem;
+    margin: 1rem 0;
+}
+
+.room-profile-contact-links .btn {
+    border-radius: 999px;
+}
+
+.room-profile-content .property-overview-section {
+    grid-template-columns: minmax(0, 1.4fr) minmax(14rem, 0.8fr);
+}
+
+.room-profile-content .property-overview-quickfacts {
+    grid-column: auto;
+}
+
+.room-profile-page #mini-map {
+    width: 100%;
+    min-height: 17rem;
+    height: clamp(18rem, 38vw, 27rem);
+    border-radius: 0.85rem;
+}
+
+.room-profile-map-note {
+    margin: 0.65rem 0 0;
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+
+.room-profile-inquiry {
+    margin-top: 1rem;
+}
+
+.room-profile-inquiry-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.room-profile-inquiry-message {
+    grid-column: 1 / -1;
+}
+
+.room-profile-inquiry-form .form-control {
+    min-height: 2.8rem;
+    border-radius: 0.7rem;
+}
+
+.room-profile-inquiry-form textarea.form-control {
+    min-height: 6rem;
+}
+
+.room-profile-inquiry-form > div > .btn {
+    justify-self: start;
+    min-width: 12rem;
+    min-height: 2.9rem;
+    border-radius: 999px;
+}
+
+.room-photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (min-width: 992px) {
+    .room-profile-page > .container {
+        display: grid;
+        grid-template-columns: minmax(0, 1.8fr) minmax(17rem, 0.75fr);
+        align-items: start;
+        gap: 0 1rem;
+    }
+
+    .room-profile-page .property-breadcrumb {
+        grid-column: 1 / -1;
+    }
+
+    .room-profile-main {
+        grid-column: 1;
+        min-width: 0;
+    }
+
+    .room-profile-sidebar {
+        grid-column: 2;
+        grid-row: 2;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .room-profile-hero-grid {
+        grid-template-columns: minmax(0, 1.2fr) minmax(15rem, 0.9fr);
+    }
+
+    .room-profile-sidebar {
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .room-profile-hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .room-profile-heading {
+        padding: 0.25rem 0;
+    }
+
+    .room-profile-content .property-overview-section {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .room-profile-content .property-overview-quickfacts {
+        grid-column: 1;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .room-profile-inquiry-fields,
+    .room-photo-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .room-profile-inquiry-message {
+        grid-column: 1;
+    }
+
+    .room-profile-highlights {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .room-profile-inquiry-form > div > .btn {
+        width: 100%;
+    }
+}
+
+body.modal-open .room-profile-page + .property-mobile-cta {
+    display: none;
+}

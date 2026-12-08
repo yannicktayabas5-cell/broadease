@@ -1,0 +1,8 @@
+config/config.php
+uploads/*
+!uploads/.gitkeep
+!uploads/houses/.gitkeep
+!uploads/rooms/.gitkeep
+!uploads/site/
+!uploads/site/.gitkeep
+!uploads/site/.htaccess

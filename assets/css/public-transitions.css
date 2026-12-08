@@ -1,0 +1,16 @@
+body.public-site .public-transition-curtain {
+    position: fixed;
+    z-index: 1020;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(110deg, rgba(13, 39, 31, 0.88), rgba(13, 39, 31, 0.52)),
+        url("../img/home-hero.jpg") center 52% / cover;
+    will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .public-site .navbar-public-floating .navbar-nav.has-sliding-indicator::before {
+        transition-duration: 240ms !important;
+    }
+}

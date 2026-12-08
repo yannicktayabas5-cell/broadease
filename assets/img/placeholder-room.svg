@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#edf2ed"/>
+  <rect x="36" y="36" width="728" height="528" rx="24" fill="#f8faf8" stroke="#d7e1d9" stroke-width="3"/>
+  <path d="M170 424h460" fill="none" stroke="#8ca398" stroke-linecap="round" stroke-width="12"/>
+  <path d="M205 424V300h390v124" fill="#dce8df" stroke="#4f7968" stroke-linejoin="round" stroke-width="12"/>
+  <path d="M205 368h390" fill="none" stroke="#4f7968" stroke-width="12"/>
+  <path d="M260 300v-36c0-22 18-40 40-40h82v76" fill="#fff" stroke="#4f7968" stroke-width="10"/>
+  <path d="M205 424v42m390-42v42" fill="none" stroke="#4f7968" stroke-linecap="round" stroke-width="12"/>
+  <rect x="530" y="160" width="94" height="94" rx="12" fill="#f1e4d3" stroke="#c89054" stroke-width="8"/>
+  <path d="M577 160v94m-47-47h94" fill="none" stroke="#c89054" stroke-width="7"/>
+  <text x="400" y="520" text-anchor="middle" font-size="24" fill="#596b62" font-family="Arial, sans-serif">Room photo not yet provided</text>
+</svg>

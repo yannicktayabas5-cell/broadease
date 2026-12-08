@@ -1,0 +1,503 @@
+.property-directory-page {
+    padding-block: clamp(1.25rem, 3vw, 2.5rem);
+    padding-top: clamp(0.9rem, 1.5vw, 1.25rem);
+    background: radial-gradient(ellipse at 2% 55%, rgba(212, 229, 205, 0.34), transparent 25rem);
+}
+
+.house-discovery-hero {
+    position: relative;
+    display: grid;
+    gap: clamp(1.25rem, 2.5vw, 2rem);
+    margin-bottom: clamp(1.25rem, 2.5vw, 1.8rem);
+    padding: clamp(1.25rem, 2.4vw, 2rem);
+    isolation: isolate;
+    background: linear-gradient(112deg, rgba(255, 253, 247, 0.9) 0%, rgba(247, 245, 235, 0.82) 54%, rgba(232, 240, 227, 0.78) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    border-radius: 1.35rem;
+    box-shadow: 0 1rem 2.5rem rgba(39, 54, 43, 0.12);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+}
+
+.house-discovery-hero::after {
+    position: absolute;
+    z-index: -1;
+    top: -8rem;
+    right: 0;
+    width: clamp(14rem, 30vw, 26rem);
+    aspect-ratio: 1;
+    background:
+        radial-gradient(ellipse at 38% 36%, rgba(103, 163, 111, 0.2) 0 22%, transparent 23%),
+        radial-gradient(ellipse at 65% 58%, rgba(180, 203, 151, 0.3) 0 30%, transparent 31%),
+        radial-gradient(ellipse at 35% 78%, rgba(218, 191, 146, 0.28) 0 22%, transparent 23%);
+    content: "";
+    pointer-events: none;
+}
+
+.house-discovery-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.house-discovery-heading > div {
+    max-width: 46rem;
+}
+
+.house-discovery-heading .section-kicker {
+    display: inline-block;
+    margin-bottom: 0.55rem;
+    color: #12815f;
+    font-size: 0.72rem;
+    font-weight: 750;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.house-discovery-heading h1 {
+    margin: 0;
+    color: #183f31;
+    font-family: var(--font-editorial);
+    font-size: clamp(2.15rem, 4.2vw, 3.8rem);
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 1.08;
+}
+
+.house-discovery-heading p {
+    margin: 0.65rem 0 0;
+    color: #5e6d63;
+    font-size: clamp(0.9rem, 1.4vw, 1rem);
+}
+
+.house-discovery-room-link {
+    display: inline-flex;
+    min-height: 2.65rem;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.55rem 1rem;
+    color: #194533;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(80, 120, 94, 0.3);
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 650;
+    text-decoration: none;
+    transition: color 160ms ease, background-color 160ms ease, transform 160ms ease;
+}
+
+.house-discovery-room-link:hover,
+.house-discovery-room-link:focus-visible {
+    color: #fff;
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+.house-search-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(13rem, 0.65fr) auto;
+    align-items: center;
+    gap: 0;
+    padding: 0.45rem;
+    background: rgba(255, 253, 248, 0.97);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 1rem;
+    box-shadow: 0 0.75rem 2rem rgba(7, 27, 21, 0.2);
+}
+
+.house-search-input {
+    min-width: 0;
+}
+
+.house-search-input .form-control,
+.house-availability-filter .form-select {
+    min-height: 2.85rem;
+    color: #25352d;
+    background-color: transparent;
+    border: 0;
+    box-shadow: none;
+    font-size: 0.85rem;
+}
+
+.house-search-input .form-control {
+    padding-right: 1rem;
+    padding-left: 2.55rem;
+}
+
+.house-search-input > i {
+    left: 1rem;
+    color: #708077;
+}
+
+.house-availability-filter {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    border-left: 1px solid #e6e8df;
+}
+
+.house-availability-filter > i {
+    flex: 0 0 auto;
+    margin-left: 0.9rem;
+    color: #526459;
+}
+
+.house-availability-filter .form-select {
+    min-width: 0;
+    padding-left: 0.65rem;
+}
+
+.house-search-panel > .btn {
+    display: inline-flex;
+    min-height: 2.8rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding-inline: 1.2rem;
+    color: #fff;
+    background: var(--primary-dark);
+    border: 0;
+    border-radius: 0.8rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.house-search-panel > .btn:hover,
+.house-search-panel > .btn:focus-visible {
+    background: var(--primary);
+}
+
+.property-directory-results {
+    margin-top: 0;
+}
+
+.property-results-summary {
+    min-height: 2.5rem;
+    margin-bottom: 0.75rem;
+    color: #506056;
+    font-size: 0.85rem;
+}
+
+.house-results-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-weight: 650;
+}
+
+.house-results-count > i {
+    color: #15936b;
+    font-size: 0.58rem;
+}
+
+.property-results-summary .house-map-link {
+    display: inline-flex;
+    min-height: 2.25rem;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem 0.75rem;
+    color: #3e5146;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid #e4e6dc;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.property-results-summary .house-map-link:hover,
+.property-results-summary .house-map-link:focus-visible {
+    color: var(--primary-dark);
+    border-color: #b8cbbd;
+}
+
+.house-card-grid {
+    gap: clamp(0.85rem, 1.5vw, 1.25rem);
+}
+
+.house-directory-card {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    color: #26342d;
+    background: #fffefb;
+    border-color: rgba(133, 111, 78, 0.16);
+    border-radius: 1rem;
+    box-shadow: 0 0.4rem 1.3rem rgba(37, 48, 41, 0.08);
+    text-decoration: none;
+}
+
+.house-directory-card:hover,
+.house-directory-card:focus-visible {
+    color: #26342d;
+    border-color: rgba(15, 91, 73, 0.38);
+    box-shadow: 0 0.9rem 2rem rgba(37, 48, 41, 0.14);
+    transform: translateY(-3px);
+}
+
+.house-directory-photo {
+    aspect-ratio: 1.6;
+    background: #e8e4da;
+}
+
+.house-directory-photo img {
+    transition: transform 260ms ease;
+}
+
+.house-directory-card:hover .house-directory-photo img,
+.house-directory-card:focus-visible .house-directory-photo img {
+    transform: scale(1.035);
+}
+
+.house-directory-photo > .house-policy-label {
+    position: absolute;
+    top: 0.65rem;
+    right: auto;
+    bottom: auto;
+    left: 0.65rem;
+    max-width: calc(100% - 1.3rem);
+    overflow: hidden;
+    gap: 0.35rem;
+    padding: 0.38rem 0.65rem;
+    color: #194533;
+    background: rgba(255, 253, 247, 0.93);
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    box-shadow: 0 0.25rem 0.9rem rgba(20, 40, 30, 0.13);
+    font-size: 0.68rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+
+.house-directory-photo > .house-availability-badge {
+    right: 0.65rem;
+    bottom: 0.65rem;
+    max-width: calc(100% - 1.3rem);
+    overflow: hidden;
+    padding: 0.38rem 0.65rem;
+    font-size: 0.68rem;
+    text-overflow: ellipsis;
+}
+
+.house-directory-copy {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 0.85rem 0.95rem 0.9rem;
+}
+
+.house-directory-copy h2 {
+    display: -webkit-box;
+    overflow: hidden;
+    margin: 0 0 0.35rem;
+    color: #244738;
+    font-size: clamp(1.12rem, 1.5vw, 1.32rem);
+    font-weight: 700;
+    line-height: 1.22;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+.house-directory-location {
+    display: -webkit-box;
+    overflow: hidden;
+    margin: 0;
+    color: #69766d;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+.house-directory-location i {
+    display: inline-block;
+    margin-right: 0.3rem;
+}
+
+.house-directory-room-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.38rem;
+    margin-top: 0.6rem;
+    color: #657369;
+    font-size: 0.72rem;
+}
+
+.house-directory-room-count i {
+    color: #63786b;
+}
+
+.house-directory-footer {
+    align-items: center;
+    margin-top: auto;
+    padding-top: 0.7rem;
+    font-size: 0.75rem;
+}
+
+.house-directory-price {
+    display: grid;
+    gap: 0.08rem;
+    color: #78847b;
+}
+
+.house-directory-footer .house-directory-price strong {
+    display: inline;
+    color: var(--primary-dark);
+    font-size: 1.02rem;
+    line-height: 1.2;
+}
+
+.house-directory-price strong small {
+    margin-left: 0.2rem;
+    color: #78847b;
+    font-size: 0.67rem;
+    font-weight: 500;
+}
+
+.house-directory-price-muted {
+    color: #78847b;
+    font-size: 0.72rem;
+}
+
+.house-card-action {
+    display: inline-flex;
+    min-height: 2.15rem;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.35rem 0.65rem;
+    color: var(--primary-dark);
+    border: 1px solid #c8d8ce;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    transition: color 160ms ease, background-color 160ms ease;
+}
+
+.house-directory-card:hover .house-card-action,
+.house-directory-card:focus-visible .house-card-action {
+    color: #fff;
+    background: var(--primary-dark);
+}
+
+@media (max-width: 767.98px) {
+    .house-discovery-heading {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .house-discovery-room-link {
+        min-height: 2.45rem;
+    }
+
+    .house-search-panel {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 0.35rem;
+        padding: 0.55rem;
+        border-radius: 1rem;
+    }
+
+    .house-search-input {
+        grid-column: 1 / -1;
+    }
+
+    .house-search-input .form-control {
+        min-height: 2.65rem;
+    }
+
+    .house-availability-filter {
+        border-left: 0;
+    }
+
+    .house-availability-filter > i {
+        margin-left: 0.55rem;
+    }
+
+    .house-availability-filter .form-select {
+        padding-right: 1.7rem;
+        font-size: 0.75rem;
+    }
+
+    .house-search-panel > .btn {
+        min-height: 2.55rem;
+        padding-inline: 0.8rem;
+        font-size: 0.75rem;
+    }
+
+    .house-search-panel > .btn span {
+        display: none;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .property-directory-page {
+        padding-block: 0.8rem 1.5rem;
+    }
+
+    .house-discovery-hero {
+        gap: 1.1rem;
+        margin-bottom: 1rem;
+        padding: 1.25rem;
+        border-radius: 1rem;
+    }
+
+    .house-discovery-heading h1 {
+        max-width: 12ch;
+        font-size: clamp(2rem, 9vw, 2.8rem);
+    }
+
+    .house-discovery-heading p {
+        max-width: 27rem;
+        font-size: 0.84rem;
+    }
+
+    .house-search-panel {
+        grid-template-columns: 1fr;
+        gap: 0.35rem;
+    }
+
+    .house-search-input {
+        grid-column: auto;
+    }
+
+    .house-availability-filter {
+        min-height: 2.6rem;
+        border-top: 1px solid #e6e8df;
+    }
+
+    .house-availability-filter .form-select {
+        min-height: 2.6rem;
+        font-size: 0.82rem;
+    }
+
+    .house-search-panel > .btn {
+        min-height: 2.65rem;
+    }
+
+    .house-search-panel > .btn span {
+        display: inline;
+    }
+
+    .property-results-summary {
+        align-items: flex-start;
+        font-size: 0.78rem;
+    }
+
+    .house-directory-photo {
+        aspect-ratio: 1.75;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .house-discovery-room-link,
+    .house-directory-card,
+    .house-directory-photo img,
+    .house-card-action {
+        transition-duration: 0.01ms;
+    }
+}
